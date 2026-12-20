@@ -160,7 +160,7 @@ npm ci
 | campus-map.html                         | キャンパスマップ                     |
 | access.html                             | アクセス情報                         |
 | question.html                           | よくある質問                         |
-| where.html{id}                          | 現在地探索                           |
+| where.html#{id}                         | 現在地探索                           |
 | lost-property.html                      | 落とし物一覧                         |
 | pamphlet.html                           | 公式パンフレット                     |
 | enquete.html                            | 来場者アンケート                     |
@@ -175,7 +175,7 @@ npm ci
 | --------------------------------------- | ------------------------------------ |
 | inquiry.html                            | お問い合わせページ                   |
 | form.html                               | お問い合わせフォーム                 |
-| sending                                 | お問い合わせフォーム送信完了         |
+| sending.html                            | お問い合わせフォーム送信完了         |
 | site-map.html                           | サイトマップ                         |
 | site-policy.html                        | サイトポリシー                       |
 | privacy-policy.html                     | プライバシーポリシー                 |
